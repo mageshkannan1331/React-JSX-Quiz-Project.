@@ -1,0 +1,44 @@
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.quiz-container {
+  width: 600px;
+  margin: auto;
+  padding: 20px;
+}
+
+.question-box {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #bbb;
+}
+
+.selected {
+  background: green;
+  color: white;
+}
+
+.score-box {
+  background: navy;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+}
